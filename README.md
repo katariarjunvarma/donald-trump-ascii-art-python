@@ -1,5 +1,6 @@
 # ASCII Art of Donald Trump using Python
-
+## Medium Blog Link
+https://medium.com/@arjunvarma5110/creating-ascii-art-of-donald-trump-using-core-python-logic-cd41c927bace
 ## Project Description
 The aim of the project is to generate an ASCII art representation of a famous personality (Donald Trump) using core Python concepts such as loops, conditional statements, and logical thinking, without using any external libraries.
 
